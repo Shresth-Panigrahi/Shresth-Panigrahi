@@ -1,6 +1,6 @@
 <div align="center">
 
-  # Hi, I'm Shresth 👋
+  # Hi, I'm Shresth <img src="https://api.iconify.design/fluent-color/star-24.svg" width="26" height="26" alt="">
 
   ### Python × Intelligent Systems
 
@@ -13,11 +13,11 @@
 
   ---
 
-  ## 👋 About Me
+  ## <img src="https://api.iconify.design/fluent-color/person-24.svg" width="22" height="22" alt=""> About Me
 
   I'm a student exploring intelligent systems with **Python**. I focus on **machine learning, generative AI, and agentic AI** — turning curiosity into experiments, projects, and progress.
 
-  ## 🎯 Focus
+  ## <img src="https://api.iconify.design/fluent-color/lightbulb-24.svg" width="22" height="22" alt=""> Focus
 
   | Area | What I'm exploring |
   | :--- | :--- |
@@ -25,13 +25,13 @@
   | **Generative AI** | Models that create |
   | **Agentic AI** | Systems that reason and act |
 
-  ## 🚀 Featured Work
+  ## <img src="https://api.iconify.design/fluent-color/code-block-24.svg" width="22" height="22" alt=""> Featured Work
 
   [**Student AI Assistant**](https://github.com/Shresth-Panigrahi/Student-AI-Assistant) — real-time transcription, intelligent Q&A, and study tools powered by Gemini.
 
   [Explore my repositories →](https://github.com/Shresth-Panigrahi?tab=repositories)
 
-  ## 🛠️ Tech Stack
+  ## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238b949e" width="20" height="20" alt=""> Tech Stack
 
   A Python-first toolkit across AI, data, backend, and development tools.
 
@@ -52,7 +52,8 @@
   
   ![Claude](https://img.shields.io/badge/Claude-151B23?style=for-the-badge&logo=claude&logoColor=white)
   ![OpenAI](https://img.shields.io/badge/OpenAI-151B23?style=for-the-badge&logo=openai&logoColor=white)
-  ![Gemini API](https://img.shields.io/badge/Gemini%20API-151B23?style=for-the-badge&logo=googlegemini&logoColor=white)
+  ![Gemini](https://img.shields.io/badge/Gemini-151B23?style=for-the-badge&logo=googlegemini&logoColor=white)
+  ![Grok](https://img.shields.io/badge/Grok-151B23?style=for-the-badge&logo=grok&logoColor=white)
   
   ### Databases & Tools
   
@@ -64,9 +65,9 @@
   
   ### Frontend
 
+  ![Next.js](https://img.shields.io/badge/Next.js-151B23?style=for-the-badge&logo=nextdotjs&logoColor=white)
   ![React](https://img.shields.io/badge/React-151B23?style=for-the-badge&logo=react&logoColor=white)
   ![TypeScript](https://img.shields.io/badge/TypeScript-151B23?style=for-the-badge&logo=typescript&logoColor=white)
-  ![Vite](https://img.shields.io/badge/Vite-151B23?style=for-the-badge&logo=vite&logoColor=white)
   ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-151B23?style=for-the-badge&logo=tailwindcss&logoColor=white)
   ![Framer Motion](https://img.shields.io/badge/Framer_Motion-151B23?style=for-the-badge&logo=framer&logoColor=white)
-  ![Zustand](https://img.shields.io/badge/Zustand-30363D?style=for-the-badge)
+  
