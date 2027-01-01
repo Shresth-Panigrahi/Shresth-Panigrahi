@@ -33,7 +33,7 @@
 
   ## 🛠️ Tech Stack
 
-  A Python-first toolkit, with technologies featured in Student AI Assistant.
+  A Python-first toolkit across AI, data, backend, and development tools.
 
   ### Backend & AI
 
@@ -41,10 +41,29 @@
   ![Machine Learning](https://img.shields.io/badge/Machine_Learning-30363D?style=for-the-badge)
   ![FastAPI](https://img.shields.io/badge/FastAPI-151B23?style=for-the-badge&logo=fastapi&logoColor=white)
   ![MongoDB](https://img.shields.io/badge/MongoDB-151B23?style=for-the-badge&logo=mongodb&logoColor=white)
-  ![Gemini](https://img.shields.io/badge/Gemini-151B23?style=for-the-badge&logo=googlegemini&logoColor=white)
   ![Faster-Whisper](https://img.shields.io/badge/Faster--Whisper-30363D?style=for-the-badge)
   ![Tavily](https://img.shields.io/badge/Tavily-30363D?style=for-the-badge)
 
+  ### Languages & Data
+  
+  ![C++](https://img.shields.io/badge/C%2B%2B-151B23?style=for-the-badge&logo=cplusplus&logoColor=white)
+  ![pandas](https://img.shields.io/badge/pandas-151B23?style=for-the-badge&logo=pandas&logoColor=white)
+  ![NumPy](https://img.shields.io/badge/NumPy-151B23?style=for-the-badge&logo=numpy&logoColor=white)
+  
+  ### AI & APIs
+  
+  ![Claude](https://img.shields.io/badge/Claude-151B23?style=for-the-badge&logo=claude&logoColor=white)
+  ![OpenAI](https://img.shields.io/badge/OpenAI-151B23?style=for-the-badge&logo=openai&logoColor=white)
+  ![Gemini API](https://img.shields.io/badge/Gemini%20API-151B23?style=for-the-badge&logo=googlegemini&logoColor=white)
+  
+  ### Databases & Tools
+  
+  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-151B23?style=for-the-badge&logo=postgresql&logoColor=white)
+  ![MySQL](https://img.shields.io/badge/MySQL-151B23?style=for-the-badge&logo=mysql&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-151B23?style=for-the-badge&logo=git&logoColor=white)
+  ![GitHub](https://img.shields.io/badge/GitHub-151B23?style=for-the-badge&logo=github&logoColor=white)
+  ![Docker](https://img.shields.io/badge/Docker-151B23?style=for-the-badge&logo=docker&logoColor=white)
+  
   ### Frontend
 
   ![React](https://img.shields.io/badge/React-151B23?style=for-the-badge&logo=react&logoColor=white)
