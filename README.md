@@ -73,3 +73,7 @@
   ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1D397C?style=for-the-badge&logo=tailwindcss&logoColor=white)
   ![Framer Motion](https://img.shields.io/badge/Framer_Motion-1D397C?style=for-the-badge&logo=framer&logoColor=white)
   
+---
+
+**Connect**
+[GitHub](https://github.com/Shresth-Panigrahi) · [LinkedIn](https://www.linkedin.com/in/shresth-panigrahi-0567831ba)
