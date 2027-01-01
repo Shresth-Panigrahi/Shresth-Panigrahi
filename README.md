@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:0d1117,100:456b91&amp;height=160&amp;section=header&amp;text=SHRESTH%20PANIGRAHI&amp;fontSize=36&amp;fontColor=ffffff" width="100%" alt="Shresth Panigrahi">
+
 <div align="center">
 
   # Hi, I'm Shresth <img src="https://api.iconify.design/fluent-color/star-24.svg" width="26" height="26" alt="">
