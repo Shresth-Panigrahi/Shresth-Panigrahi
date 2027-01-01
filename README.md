@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Shresth-Panigrahi/Shresth-Panigrahi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  # Hi, I'm Shresth 👋
 
-Here are some ideas to get you started:
+  ### Python × Intelligent Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+  **Machine Learning · Generative AI · Agentic AI**
+
+  ![Python](https://img.shields.io/badge/Python-151B23?style=for-the-badge&logo=python&logoColor=FFD43B)
+  ![GitHub](https://img.shields.io/badge/GitHub-151B23?style=for-the-badge&logo=github&logoColor=white)
+
+  </div>
+
+  ---
+
+  ## ⚡ Turning curiosity into code
+
+  I'm exploring intelligent systems with **Python** — from machine learning to generative and agentic AI. This is where ideas become experiments, projects, and progress.
+
+  ## 🎯 Focus
+
+  | Area | What I'm exploring |
+  | :--- | :--- |
+  | **Machine Learning** | Finding patterns in data |
+  | **Generative AI** | Models that create |
+  | **Agentic AI** | Systems that reason and act |
+
+  ## 🚀 Explore
+
+  [See my repositories →](https://github.com/Shresth-Panigrahi?tab=repositories)
