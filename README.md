@@ -40,10 +40,8 @@
   ![Python](https://img.shields.io/badge/Python-151B23?style=for-the-badge&logo=python&logoColor=FFD43B)
   ![Machine Learning](https://img.shields.io/badge/Machine_Learning-30363D?style=for-the-badge)
   ![FastAPI](https://img.shields.io/badge/FastAPI-151B23?style=for-the-badge&logo=fastapi&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-151B23?style=for-the-badge&logo=mongodb&logoColor=white)
   ![Faster-Whisper](https://img.shields.io/badge/Faster--Whisper-30363D?style=for-the-badge)
-  ![Tavily](https://img.shields.io/badge/Tavily-30363D?style=for-the-badge)
-
+  
   ### Languages & Data
   
   ![C++](https://img.shields.io/badge/C%2B%2B-151B23?style=for-the-badge&logo=cplusplus&logoColor=white)
